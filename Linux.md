@@ -43,14 +43,14 @@ For this tutorial, we are going to use Debian 12 stable in a terminal-only fashi
     mkdir working_dir
     cd working_dir
     ```
-2. Set shell variables for the build and install directory
+2. Set shell variables for the build and install directories
     ```bash
     BUILD_DIR=$PWD/build
     INSTALL_DIR=$PWD/local-install
     ```
 > [!NOTE]
 > 
-> We are going for a local installation at ```/tmp/local-install```, building the package at ```/tmp/build```.
+> We are going for a local installation at ```/tmp/working_dir/local-install```, building the package at ```/tmp/working_dir/build```.
 
 3. Clone minpack-builder by running ```git clone https://github.com/luau-project/minpack-builder```
 
