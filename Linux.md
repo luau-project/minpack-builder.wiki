@@ -56,7 +56,36 @@ For this tutorial, we are going to use Debian 12 stable in a terminal-only fashi
 
     ![Screenshot from 2024-05-03 15-34-52](https://github.com/luau-project/minpack-builder/assets/18295115/0a24bfac-b4df-48cb-932b-8ff1cfe01bfe)
 
-4. By default, minpack-builder downloads (optional param ```USE_DOWNLOAD=ON```) minpack source code to the same directory of minpack-builder (optional param ```DOWNLOAD_DIR```)
+4. By default, minpack-builder downloads (optional param ```USE_DOWNLOAD=ON```) minpack source code to the same directory of minpack-builder (optional param ```DOWNLOAD_DIR```).
 
     ```
+    cmake --install-prefix $INSTALL_DIR -S minpack-builder -B $BUILD_DIR
     ```
+
+> [!NOTE]
+> 
+> If the optional param ```CMAKE_BUILD_TYPE``` is not specified, a Release build is configured.
+
+5. Review the configuration summary and proceed to build
+
+    ![Screenshot from 2024-05-03 15-45-32](https://github.com/luau-project/minpack-builder/assets/18295115/f8d4054b-0c04-483b-8245-32b116c58acd)
+
+6. Build the library. 
+
+    ```
+    cmake --build $BUILD_DIR
+    ```
+
+    ![Screenshot from 2024-05-03 15-49-34](https://github.com/luau-project/minpack-builder/assets/18295115/1ba94573-5582-4d76-9f65-435a1963d8f6)
+
+> [!NOTE]
+> 
+> By default, only the shared library is built. You can build the static library by feeding ```BUILD_STATIC_LIBS=ON``` in the configuration step.
+
+7. Install the library
+
+    ```
+    cmake --install $BUILD_DIR
+    ```
+
+    ![Screenshot from 2024-05-03 15-52-36](https://github.com/luau-project/minpack-builder/assets/18295115/84130dec-f122-4594-a8d1-25100bbaff49)
