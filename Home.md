@@ -1,1 +1,1 @@
-Welcome to the minpack-builder wiki! Visit the [documentation](../tree/main/doc/Home.md).
+Welcome to the minpack-builder wiki! Visit the [documentation](../tree/main/doc/README.md).
