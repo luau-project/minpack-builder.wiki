@@ -1,4 +1,6 @@
-Welcome to the minpack-builder wiki!
+# Documentation
+
+Welcome to the minpack-builder wiki! Here, you can find all the possible configuration options supported by ```minpack-builder```, and detailed build-and-install instructions for minpack on different combinations of platform / Fortran compiler toolchain. Moreover, we provide documentation to use minpack as a CMake package after you installed it through ```minpack-builder```.
 
 ## Table of Contents
 * [Configuration Options](#configuration-options)
@@ -117,7 +119,7 @@ Welcome to the minpack-builder wiki!
 > 
 > At the moment, the documentation for usage is in early stages.
 
-The usage is split by platform and Fortran compiler. For now, you can check the usage on Linux, building minpack with GFortran.
+The build-and-install usage is split by platform and Fortran compiler. For now, you can check the usage on Linux, building minpack with GFortran.
 
 * [Linux: building minpack with GFortran](Linux)
 
