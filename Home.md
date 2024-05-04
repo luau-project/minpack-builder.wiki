@@ -15,7 +15,7 @@ Welcome to the minpack-builder wiki! Here, you can find all the possible configu
     * [MINPACK_INSTALL_INCLUDEDIR](#MINPACK_INSTALL_INCLUDEDIR)
     * [MINPACK_INSTALL_DOCDIR](#MINPACK_INSTALL_DOCDIR)
     * [MINPACK_INSTALL_PKGCONFIGDIR](#MINPACK_INSTALL_PKGCONFIGDIR)
-* [Usage](#usage)
+* [Build and Install Usage](#build-and-install-usage)
 * [CMake Package](#cmake-package)
 
 ## Configuration Options
@@ -113,7 +113,7 @@ Welcome to the minpack-builder wiki! Here, you can find all the possible configu
 * Description: Installation directory for pkg-config (.pc) files.
 * Note: This value must be a relative path to ${CMAKE_INSTALL_PREFIX}.
 
-## Usage
+## Build and Install Usage
 
 > [!IMPORTANT]
 > 
@@ -121,7 +121,7 @@ Welcome to the minpack-builder wiki! Here, you can find all the possible configu
 
 The build-and-install usage is split by platform and Fortran compiler. For now, you can check the usage on Linux, building minpack with GFortran.
 
-* [Linux: building minpack with GFortran](Linux)
+* [Linux: building minpack with GFortran](Build-and-Install-on-Linux)
 
 ## CMake Package
 
