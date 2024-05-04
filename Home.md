@@ -20,7 +20,7 @@ Welcome to the minpack-builder wiki!
 > 
 > Each parameter below can be set by adding ```"-D<PARAMETER>=<VALUE>"``` in the command line.
 > 
-> For instance, ```cmake "-DCMAKE_BUILD_TYPE=Debug" <PARAMETER LIST> ``` would produce a debug build.
+> For instance, ```cmake "-DCMAKE_BUILD_TYPE=Debug" <PARAMETER LIST> ``` would configure a debug build.
 
 ### CMAKE_BUILD_TYPE
 
