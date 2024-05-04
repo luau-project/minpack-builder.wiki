@@ -14,6 +14,7 @@ Welcome to the minpack-builder wiki!
     * [MINPACK_INSTALL_DOCDIR](#MINPACK_INSTALL_DOCDIR)
     * [MINPACK_INSTALL_PKGCONFIGDIR](#MINPACK_INSTALL_PKGCONFIGDIR)
 * [Usage](#usage)
+* [CMake Package](#cmake-package)
 
 ## Configuration Options
 > [!TIP]
@@ -119,3 +120,7 @@ Welcome to the minpack-builder wiki!
 The usage is split by platform and Fortran compiler. For now, you can check the usage on Linux, building minpack with GFortran.
 
 * [Linux: building minpack with GFortran](Linux)
+
+## CMake Package
+
+After you have built and installed minpack through ```minpack-builder```, you can use minpack as a CMake Package. For detailed instructions, have a read at [CMake Package](CMake-Package).
