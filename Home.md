@@ -12,7 +12,7 @@ Welcome to the minpack-builder wiki!
     * [MINPACK_INSTALL_LIBDIR](#MINPACK_INSTALL_LIBDIR)
     * [MINPACK_INSTALL_INCLUDEDIR](#MINPACK_INSTALL_INCLUDEDIR)
     * [MINPACK_INSTALL_DOCDIR](#MINPACK_INSTALL_DOCDIR)
-    * [MINPACK_INSTALL_PKGCONFIG_DIR](#MINPACK_INSTALL_PKGCONFIG_DIR)
+    * [MINPACK_INSTALL_PKGCONFIGDIR](#MINPACK_INSTALL_PKGCONFIGDIR)
 * [Usage](#usage)
 
 ## Configuration Options
@@ -102,9 +102,9 @@ Welcome to the minpack-builder wiki!
 * Description: Installation directory for documentation.
 * Note: This value must be a relative path to ${CMAKE_INSTALL_PREFIX}.
 
-### MINPACK_INSTALL_PKGCONFIG_DIR
+### MINPACK_INSTALL_PKGCONFIGDIR
 
-* Parameter: MINPACK_INSTALL_PKGCONFIG_DIR
+* Parameter: MINPACK_INSTALL_PKGCONFIGDIR
 * Type: PATH
 * Default value: ${MINPACK_INSTALL_LIBDIR}/pkgconfig
 * Description: Installation directory for pkg-config (.pc) files.
@@ -114,7 +114,7 @@ Welcome to the minpack-builder wiki!
 
 > [!IMPORTANT]
 > 
-> At the moment, the documentation is in early stages.
+> At the moment, the documentation for usage is in early stages.
 
 The usage is split by platform and Fortran compiler. For now, you can check the usage on Linux, building minpack with GFortran.
 
