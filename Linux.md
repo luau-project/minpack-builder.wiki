@@ -5,6 +5,7 @@ For this tutorial, we are going to use Debian 12 stable in a terminal-only fashi
 ## Table of Contents
 
 * [Requirements](#requirements)
+    * [Install the required tools](#install-the-required-tools)
 * [Build and Install minpack](#build-and-install-minpack)
 
 ## Requirements
@@ -17,6 +18,9 @@ For this tutorial, we are going to use Debian 12 stable in a terminal-only fashi
    * git;
    * make;
    * cmake (>= 3.17).
+
+### Install the required tools
+
 > [!TIP]
 > 
 > Install them all at once running the following command in the terminal:
@@ -24,16 +28,18 @@ For this tutorial, we are going to use Debian 12 stable in a terminal-only fashi
 > sudo apt install -f -y gfortran git make cmake
 > ```
 
-5. Check that everything went fine. You should have all these tools installed, and the following commands should suceed:
-    ```bash
-    gfortran --version
-    git --version
-    make --version
-    cmake --version
-    ```
-    The result on terminal should be more or less like this:
+Check that everything went fine. You should have all these tools installed, and the following commands should suceed:
 
-    ![Screenshot from 2024-05-03 15-06-07](https://github.com/luau-project/minpack-builder/assets/18295115/701c8d97-a2d6-4f6b-a464-0dc8c6ae2328)
+```bash
+gfortran --version
+git --version
+make --version
+cmake --version
+```
+
+The result on terminal should be more or less like this:
+
+![Screenshot from 2024-05-03 15-06-07](https://github.com/luau-project/minpack-builder/assets/18295115/701c8d97-a2d6-4f6b-a464-0dc8c6ae2328)
 
 ## Build and Install minpack
 
@@ -56,7 +62,7 @@ For this tutorial, we are going to use Debian 12 stable in a terminal-only fashi
 
     ![Screenshot from 2024-05-03 15-34-52](https://github.com/luau-project/minpack-builder/assets/18295115/0a24bfac-b4df-48cb-932b-8ff1cfe01bfe)
 
-4. By default, minpack-builder downloads (optional param ```USE_DOWNLOAD=ON```) minpack source code to the same directory of minpack-builder (optional param ```DOWNLOAD_DIR```).
+4. By default, minpack-builder downloads (optional param ```USE_DOWNLOAD``` is ```ON```) minpack source code to the same directory of minpack-builder (provided by optional param ```DOWNLOAD_DIR```).
 
     ```
     cmake --install-prefix $INSTALL_DIR -S minpack-builder -B $BUILD_DIR
@@ -80,7 +86,7 @@ For this tutorial, we are going to use Debian 12 stable in a terminal-only fashi
 
 > [!NOTE]
 > 
-> By default, only the shared library is built. You can build the static library by feeding ```BUILD_STATIC_LIBS=ON``` in the configuration step.
+> By default, only the shared library is built. You can build the static library by feeding ```-DBUILD_STATIC_LIBS=ON``` in the configuration step.
 
 7. Install the library
 
